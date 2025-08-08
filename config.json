@@ -1,0 +1,18 @@
+{
+  "fonts": {
+    "display": "https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap"
+  },
+  "audio": {
+    "lobby": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_2d8f9f.mp3?filename=lounge-ambient-10169.mp3",
+    "mainroom": "https://cdn.pixabay.com/download/audio/2022/03/16/audio_57a6b2.mp3?filename=chill-ambient-10241.mp3",
+    "vip": "https://cdn.pixabay.com/download/audio/2022/03/16/audio_1adf4b.mp3?filename=jazz-10242.mp3",
+    "swipe": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_2e7ba9.mp3?filename=card-swipe-10168.mp3",
+    "deal": "https://cdn.pixabay.com/download/audio/2022/03/16/audio_1b2f45.mp3?filename=card-deal-10250.mp3",
+    "win": "https://cdn.pixabay.com/download/audio/2022/03/16/audio_5a62d8.mp3?filename=jackpot-10260.mp3"
+  },
+  "images": {
+    "smoke": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&q=60",
+    "tableTexture": "https://images.unsplash.com/photo-1535920527001-0f3a4d3c6c4b?w=1200&q=60",
+    "vipOverlay": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&q=60"
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Dragon's Pot — Neon Hold'em</title>
+  <link id="fontLink" rel="stylesheet" href=""/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="app">
+    <header class="brand">
+      <h1 id="logo">🐉 Dragon's Pot</h1>
+      <small>Smoky Neon Texas Hold'em • Virtual Credits Only</small>
+    </header>
+
+    <section id="lobby" class="panel">
+      <div class="row">
+        <input id="name" placeholder="Your handle (e.g. Lucky Lee)"/>
+        <button id="joinLobby">Join Lobby</button>
+      </div>
+
+      <div class="row">
+        <button id="createTable">Create Table</button>
+        <button id="listTables">Refresh Tables</button>
+      </div>
+
+      <div id="tables" class="box"></div>
+      <div class="tip">Easter egg: double‑tap the logo to reset win streak.</div>
+    </section>
+
+    <section id="tablePanel" class="panel hidden">
+      <div id="tableHeader" class="row">
+        <button id="backToLobby">⬅ Back</button>
+        <h2 id="tableTitle">Table</h2>
+        <button id="startGame">Start Game</button>
+      </div>
+
+      <div id="tableArea">
+        <canvas id="tableCanvas" width="960" height="540"></canvas>
+        <aside id="ui">
+          <div id="playersList" class="box"></div>
+          <div id="controlsPanel">
+            <input id="betAmount" type="number" value="10" min="1" />
+            <button id="betBtn">Swipe to Bet</button>
+            <button id="checkBtn">Check</button>
+            <button id="foldBtn">Fold</button>
+            <button id="dealBtn">Deal/Next</button>
+          </div>
+          <div id="chat" class="box">
+            <div id="chatFeed"></div>
+            <div class="row">
+              <input id="chatInput" placeholder="Say something..."/>
+              <button id="chatSend">Send</button>
+            </div>
+          </div>
+          <div id="logs" class="box"></div>
+        </aside>
+      </div>
+    </section>
+  </div>
+
+  <audio id="music" loop></audio>
+  <audio id="sfxSwipe"></audio>
+  <audio id="sfxDeal"></audio>
+  <audio id="sfxWin"></audio>
+
+  <div id="vipBanner" class="hidden">
+    <div class="banner">VIP ROOM UNLOCKED</div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
